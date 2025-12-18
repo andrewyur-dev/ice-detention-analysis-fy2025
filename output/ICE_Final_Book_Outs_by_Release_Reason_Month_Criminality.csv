@@ -1,0 +1,50 @@
+release_reason,criminality,oct,nov,dec,jan,feb,mar,apr,may,jun,jul,aug,sep,total,Key
+Total,,21709,20890,20696,19970,17330,19363,21115,26798,29387,30729,32395,23637,284019,1
+Bonded Out,Total,909,653,806,677,803,1791,2512,2438,2479,2051,899,464,16482,1
+Bonded Out,Convicted Criminal,223,193,232,161,187,349,517,457,473,350,144,71,3357,1
+Bonded Out,Pending Criminal Charges,327,247,326,268,277,531,806,899,798,596,256,131,5462,1
+Bonded Out,Other Immigration Violator,359,213,248,248,339,911,1189,1082,1208,1105,499,262,7663,1
+Bond Set by ICE,Total,109,92,114,149,80,50,79,89,91,113,62,31,1059,1
+Bond Set by ICE,Convicted Criminal,19,29,27,17,16,9,16,17,18,26,18,5,217,1
+Bond Set by ICE,Pending Criminal Charges,40,26,50,45,28,16,26,35,33,31,10,6,346,1
+Bond Set by ICE,Other Immigration Violator,50,37,37,87,36,25,37,37,40,56,34,20,496,1
+Bond Set by IJ,Total,800,561,692,528,723,1741,2433,2349,2388,1938,837,433,15423,1
+Bond Set by IJ,Convicted Criminal,204,164,205,144,171,340,501,440,455,324,126,66,3140,1
+Bond Set by IJ,Pending Criminal Charges,287,221,276,223,249,515,780,864,765,565,246,125,5116,1
+Bond Set by IJ,Other Immigration Violator,309,176,211,161,303,886,1152,1045,1168,1049,465,242,7167,1
+Order of Recognizance,Total,1494,1480,1108,1023,326,99,125,142,148,277,219,145,6586,1
+Order of Recognizance,Convicted Criminal,163,140,162,158,55,16,21,18,19,16,18,10,796,1
+Order of Recognizance,Pending Criminal Charges,334,244,360,325,98,38,31,40,27,22,25,12,1556,1
+Order of Recognizance,Other Immigration Violator,997,1096,586,540,173,45,73,84,102,239,176,123,4234,1
+Order of Supervision,Total,457,443,432,537,108,62,106,136,83,143,107,55,2669,1
+Order of Supervision,Convicted Criminal,189,195,179,239,38,17,21,12,27,22,35,20,994,1
+Order of Supervision,Pending Criminal Charges,109,100,82,135,24,8,16,17,12,25,17,5,550,1
+Order of Supervision,Other Immigration Violator,159,148,171,163,46,37,69,107,44,96,55,30,1125,1
+Paroled,Total,4385,4962,5159,4962,559,46,64,38,67,81,157,73,20553,1
+Paroled,Convicted Criminal,64,62,59,60,12,3,3,0,1,4,1,0,269,1
+Paroled,Pending Criminal Charges,43,51,51,48,7,5,5,2,7,1,7,3,230,1
+Paroled,Other Immigration Violator,4278,4849,5049,4854,540,38,56,36,59,76,149,70,20054,1
+Proceedings Terminated,Total,84,58,50,56,55,65,56,84,111,92,118,89,918,1
+Proceedings Terminated,Convicted Criminal,30,24,25,30,28,38,34,38,47,45,52,38,429,1
+Proceedings Terminated,Pending Criminal Charges,15,12,11,10,13,13,8,23,24,17,21,13,180,1
+Proceedings Terminated,Other Immigration Violator,39,22,14,16,14,14,14,23,40,30,45,38,309,1
+Release to Remove,Total,13645,12608,12300,11915,14314,15916,16995,22520,24887,26697,29446,21158,222401,1
+Release to Remove,Convicted Criminal,4944,4874,4761,4978,6300,7292,7997,10478,10125,9773,10166,7241,88929,1
+Release to Remove,Pending Criminal Charges,1608,1639,1539,1684,2400,3718,4125,5934,6565,7183,7870,5461,49726,1
+Release to Remove,Other Immigration Violator,7093,6095,6000,5253,5614,4906,4873,6108,8197,9741,11410,8456,83746,1
+Relief Granted by IJ,Total,128,94,105,94,85,102,111,159,201,237,258,190,1764,1
+Relief Granted by IJ,Convicted Criminal,55,28,38,37,28,28,34,53,52,51,64,53,521,1
+Relief Granted by IJ,Pending Criminal Charges,14,14,15,10,8,7,8,18,26,35,38,26,219,1
+Relief Granted by IJ,Other Immigration Violator,59,52,52,47,49,67,69,88,123,151,156,111,1024,1
+Transfer to U.S. Marshals or other agency,Total,591,555,524,633,979,1161,1068,1071,930,837,824,563,9736,1
+Transfer to U.S. Marshals or other agency,Convicted Criminal,398,326,307,409,622,699,680,700,546,518,483,344,6032,1
+Transfer to U.S. Marshals or other agency,Pending Criminal Charges,140,142,138,170,267,377,292,292,301,241,273,138,2771,1
+Transfer to U.S. Marshals or other agency,Other Immigration Violator,53,87,79,54,90,85,96,79,83,78,68,81,933,1
+Transferred,Total,15,36,211,69,99,113,73,205,471,307,361,896,2856,1
+Transferred,Convicted Criminal,5,14,43,19,52,36,25,86,181,86,129,296,972,1
+Transferred,Pending Criminal Charges,3,7,11,6,21,41,29,47,114,68,118,234,699,1
+Transferred,Other Immigration Violator,7,15,157,44,26,36,19,72,176,153,114,366,1185,1
+Other,Total,1,1,1,4,2,8,5,5,10,7,6,4,54,1
+Other,Convicted Criminal,1,1,1,0,0,5,1,2,3,2,2,2,20,1
+Other,Pending Criminal Charges,0,0,0,1,1,2,2,0,4,1,1,1,13,1
+Other,Other Immigration Violator,0,0,0,3,1,1,2,3,3,4,3,1,21,1
